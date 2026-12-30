@@ -11,7 +11,7 @@ export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}
 export ICON=/usr/share/icons/hicolor/scalable/apps/org.gnome.Lollypop.svg
 export DESKTOP=/usr/share/applications/org.gnome.Lollypop.desktop
 export STARTUPWMCLASS=org.gnome.Lollypop
-export USE_HOST_DRIVERS_EXPERIMENTAL=1
+export USE_HOST_DRIVERS=1
 export DEPLOY_PYTHON=1
 export DEPLOY_PIPEWIRE=1
 
